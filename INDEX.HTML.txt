@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>England MAFIYA — Match Predictions & Live Insights</title>
+  <meta name="description" content="England MAFIYA: Daily cricket match predictions, live toss updates, and short expert analysis. Join our community for free match insights." />
+  <meta name="theme-color" content="#0b6efd">
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:title" content="England MAFIYA — Match Predictions & Insights" />
+  <meta property="og:description" content="Get daily cricket predictions, toss updates and short analyses — free." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="" />
+  <meta property="og:url" content="" />
+
+  <!-- Fonts (system fallback included) -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg-1: #071028;
+      --card: rgba(255,255,255,0.03);
+      --muted: #9aa4b2;
+      --accent: #0b6efd;
+      --white: #ffffff;
+      --glass: rgba(255,255,255,0.03);
+      --radius: 14px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: radial-gradient(1200px 600px at 10% 10%, rgba(11,110,253,0.06), transparent 8%), linear-gradient(180deg, var(--bg-1) 0%, #041022 100%);
+      color:var(--white);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      padding:28px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      min-height:100vh;
+    }
+
+    .wrap{
+      width:100%;
+      max-width:1100px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border-radius:16px;
+      padding:28px;
+      display:grid;
+      grid-template-columns: 1fr 380px;
+      gap:28px;
+      box-shadow: 0 20px 50px rgba(2,6,23,0.7);
+    }
+
+    @media (max-width:920px){
+      .wrap{grid-template-columns: 1fr; padding:20px}
+    }
+
+    .left{
+      padding:6px 8px;
+    }
+    .brand{
+      display:flex;
+      gap:10px;
+      align-items:center;
+      margin-bottom:14px;
+    }
+    .logo {
+      width:46px;
+      height:46px;
+      border-radius:10px;
+      background: linear-gradient(135deg,#0b6efd,#7c3aed);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-weight:800;
+      color:white;
+      font-size:18px;
+      box-shadow: 0 8px 26px rgba(11,110,253,0.12);
+    }
+    .brand h4{margin:0; font-size:15px; letter-spacing:0.4px}
+    .badge{
+      display:inline-block;
+      background: rgba(255,255,255,0.03);
+      color:var(--accent);
+      padding:6px 10px;
+      border-radius:999px;
+      font-weight:700;
+      font-size:13px;
+      margin-bottom:12px;
+    }
+
+    h1{
+      margin:0 0 12px 0;
+      font-size:30px;
+      line-height:1.04;
+      letter-spacing:-0.2px;
+    }
+    p.lead{
+      margin:0 0 18px 0;
+      color:var(--muted);
+      font-size:15px;
+      max-width:68ch;
+    }
+
+    .features{
+      display:flex;
+      gap:10px;
+      flex-wrap:wrap;
+      margin-top:16px;
+    }
+    .feature{
+      background:var(--card);
+      padding:10px 14px;
+      border-radius:12px;
+      font-size:14px;
+      color:var(--muted);
+    }
+
+    .right{
+      background: linear-gradient(180deg, rgba(255,255,255,0.015), rgba(255,255,255,0.01));
+      border-radius:12px;
+      padding:20px;
+      box-shadow: 0 10px 30px rgba(2,6,23,0.5);
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      justify-content:center;
+    }
+
+    .right .title{
+      font-weight:700;
+      margin-bottom:12px;
+      font-size:16px;
+      text-align:center;
+    }
+
+    .cta{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:10px;
+      width:100%;
+      text-decoration:none;
+      padding:14px 16px;
+      border-radius:12px;
+      font-weight:800;
+      font-size:16px;
+      background:linear-gradient(90deg,var(--accent), #6a5cff);
+      color:white;
+      border:none;
+      cursor:pointer;
+      box-shadow: 0 14px 34px rgba(11,110,253,0.18);
+      transition: transform .18s ease, box-shadow .18s ease;
+    }
+    .cta:hover{ transform: translateY(-4px); box-shadow: 0 20px 46px rgba(11,110,253,0.22); }
+
+    .meta{
+      display:flex;
+      gap:8px;
+      color:var(--muted);
+      margin-top:12px;
+      font-size:14px;
+      align-items:center;
+    }
+
+    .small{
+      color:var(--muted);
+      font-size:13px;
+      margin-top:10px;
+      text-align:center;
+    }
+
+    .footer{
+      margin-top:18px;
+      font-size:12px;
+      color:#9aa4b2;
+      text-align:center;
+    }
+
+    /* subtle animated ping behind CTA */
+    .cta-wrap{ position:relative; width:100%; }
+    .pulse{
+      position:absolute;
+      inset:0;
+      border-radius:12px;
+      z-index:0;
+      filter: blur(18px);
+      opacity:0.12;
+      background: radial-gradient(circle at 10% 20%, rgba(11,110,253,0.22), transparent 10%), radial-gradient(circle at 80% 80%, rgba(122,58,237,0.12), transparent 10%);
+      pointer-events:none;
+    }
+    .cta,.cta *{position:relative; z-index:1}
+
+    /* small responsive tweaks */
+    @media (max-width:420px){
+      h1{font-size:22px}
+      .wrap{padding:16px}
+      .right{padding:16px}
+    }
+
+    /* accessibility focus */
+    a:focus { outline: 3px solid rgba(11,110,253,0.22); outline-offset:3px; border-radius:8px; }
+  </style>
+</head>
+
+<body>
+  <main class="wrap" role="main" aria-labelledby="pageTitle">
+    <section class="left" aria-label="Main info">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">EM</div>
+        <div>
+          <h4>England MAFIYA</h4>
+          <div style="color:var(--muted); font-size:13px;">Cricket Predictions • Free Community</div>
+        </div>
+      </div>
+
+      <div class="badge">Daily Predictions • Live Updates</div>
+
+      <h1 id="pageTitle">Get Fast Match Predictions & Short Live Analysis</h1>
+
+      <p class="lead">
+        Want to know who’s likely to win the next match? Join thousands of cricket fans for short, reliable pre-match predictions, toss & session alerts, and quick expert notes — all free and easy.
+      </p>
+
+      <div class="features" aria-hidden="false">
+        <div class="feature">Daily match predictions</div>
+        <div class="feature">Live toss & session alerts</div>
+        <div class="feature">Short expert analysis</div>
+        <div class="feature">Free community</div>
+      </div>
+
+      <p class="small">Click the join button on the right — it opens a new tab. Disclaimer below.</p>
+
+      <div class="footer" role="contentinfo">
+        <div style="color:var(--muted); margin-top:8px;">
+          Disclaimer: The predictions are opinion-based and provided for entertainment purposes only.
+        </div>
+      </div>
+    </section>
+
+    <aside class="right" aria-label="Join section">
+      <div class="title">Exclusive Cricket Community</div>
+
+      <div class="cta-wrap" style="width:100%; max-width:320px;">
+        <div class="pulse" aria-hidden="true"></div>
+
+        <!-- IMPORTANT: Telegram link attached here -->
+        <a class="cta"
+           href="https://t.me/+0F5MHFPLpMA4YzVl"
+           target="_blank"
+           rel="noopener noreferrer nofollow"
+           aria-label="Join England MAFIYA on Telegram (opens new tab)">
+          <!-- simple SVG icon -->
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+            <path d="M21 3L3 10.5L8.5 12.5L10 18L12.5 13L19 14.5L21 3Z" fill="white" opacity="0.95"/>
+          </svg>
+          Join England MAFIYA
+        </a>
+      </div>
+
+      <div class="meta" aria-hidden="false">
+        <div>🏏 Live tips</div>
+        <div>•</div>
+        <div>✅ Free</div>
+      </div>
+
+      <div style="width:100%; margin-top:14px; font-size:13px; color:var(--muted); text-align:center;">
+        <strong style="color:var(--white);">Next match insights — coming soon</strong>
+        <div style="margin-top:6px;">Be early: join before the match starts.</div>
+      </div>
+    </aside>
+  </main>
+
+  <!-- Optional: add analytics / meta pixel here -->
+  <!-- Example place: paste your Meta Pixel script just above this comment block -->
+  <!--
+  <script>
+    // Paste Meta Pixel code here if you have one
+  </script>
+  -->
+
+  <script>
+    // small enhancement: smooth scroll fallback and focus handling for accessibility
+    (function(){
+      // if someone opens the page with keyboard, show focus outlines
+      var handleFirstTab = function(e) {
+        if (e.key === 'Tab') {
+          document.body.classList.add('show-focus');
+          window.removeEventListener('keydown', handleFirstTab);
+        }
+      };
+      window.addEventListener('keydown', handleFirstTab);
+    })();
+  </script>
+</body>
+</html>
